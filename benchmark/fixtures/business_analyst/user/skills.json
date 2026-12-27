@@ -1,0 +1,24 @@
+{
+  "schema_version": "8.0",
+  "skills": {
+    "Business analysis": [
+      "Requirements elicitation",
+      "Stakeholder workshops",
+      "Process mapping",
+      "Acceptance criteria",
+      "User acceptance testing (UAT)"
+    ],
+    "Data and reporting": [
+      "SQL",
+      "Microsoft Excel",
+      "Power BI",
+      "Data reconciliation",
+      "KPI reporting"
+    ],
+    "Sales operations": [
+      "Customer discovery",
+      "Sales pipeline analysis",
+      "CRM reporting"
+    ]
+  }
+}

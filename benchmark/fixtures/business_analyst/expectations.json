@@ -1,0 +1,45 @@
+{
+  "company": "Seacrest Retail Group",
+  "role": "Business Analyst",
+  "folder": "seacrest_retail_group_business_analyst",
+  "supported_terms": [
+    "requirements elicitation",
+    "process mapping",
+    "SQL",
+    "Excel",
+    "Power BI",
+    "UAT",
+    "stakeholder workshops"
+  ],
+  "unsupported_terms": [
+    "SAP",
+    "Jira",
+    "Python"
+  ],
+  "expected_metrics": [
+    "26%",
+    "12 hours",
+    "3 hours",
+    "42",
+    "18",
+    "18%",
+    "6 hours",
+    "2 hours"
+  ],
+  "expected_certifications": [
+    "Entry Certificate in Business Analysis (ECBA)"
+  ],
+  "relevant_roles": [
+    "Business Analyst",
+    "Sales Representative"
+  ],
+  "irrelevant_roles": [
+    "Waiter",
+    "The Lantern Bistro"
+  ],
+  "relevant_organizations": [
+    "Cedar Peak Retail",
+    "Northshore Office Products"
+  ],
+  "expected_degree": "Bachelor of Business Administration"
+}
