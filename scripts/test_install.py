@@ -38,7 +38,7 @@ class InstallTests(unittest.TestCase):
             ".agents/skills/resume-writer/verbs.md",
             ".agents/skills/user-json-memory/user.schema.json",
             ".codex/hooks/subagent_start.py",
-            "formatter/format_resume.py", "AGENTS.md", "instruction.md", "shared-rules.md",
+            "formatter/format_resume.py", "AGENTS.md", "instruction.md", "pre-run.md", "shared-rules.md",
         ):
             self.assertEqual((self.target / relative).read_bytes(), (ROOT / relative).read_bytes())
         self.assertFalse((self.target / "config.json").exists())
