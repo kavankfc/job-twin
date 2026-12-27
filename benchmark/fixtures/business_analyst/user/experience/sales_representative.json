@@ -1,0 +1,50 @@
+{
+  "schema_version": "8.0",
+  "title": "Sales Representative",
+  "organization": "Northshore Office Products",
+  "location": "Remote",
+  "dates": "June 2016 – December 2018",
+  "technologies": [
+    "Microsoft Excel",
+    "CRM"
+  ],
+  "scale": [
+    "B2B customer accounts",
+    "weekly sales forecasts"
+  ],
+  "highlights": [
+    {
+      "situation": "Small-business customers needed product recommendations that matched their purchasing requirements.",
+      "action": {
+        "methodologies": [
+          "customer discovery",
+          "needs analysis"
+        ],
+        "technical_tools": [
+          "CRM"
+        ],
+        "description": "Asked customers about order volumes, delivery constraints, and product needs, then recorded requirements for the account team."
+      },
+      "outcomes": [
+        "Improved repeat-order rate by 18%."
+      ]
+    },
+    {
+      "situation": "Sales managers needed a consistent view of pipeline and forecast changes.",
+      "action": {
+        "methodologies": [
+          "sales pipeline analysis",
+          "forecast reporting"
+        ],
+        "technical_tools": [
+          "CRM",
+          "Microsoft Excel"
+        ],
+        "description": "Maintained opportunity records and prepared a weekly Excel forecast from CRM data."
+      },
+      "outcomes": [
+        "Reduced weekly forecast preparation from 6 hours to 2 hours."
+      ]
+    }
+  ]
+}

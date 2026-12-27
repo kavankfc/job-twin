@@ -1,0 +1,16 @@
+{
+  "schema_version": "8.0",
+  "candidate": {
+    "name": "Alex Example",
+    "location": "Remote",
+    "email": "alex@example.invalid",
+    "phone": "+1-604-555-0101",
+    "linkedin": "https://www.linkedin.com/in/alex-example-fixture/"
+  },
+  "professional_identity": [
+    "Business analyst with five years of retail operations analysis and three years of customer-facing B2B sales experience."
+  ],
+  "career_transition_justification": {},
+  "company_preferences": [],
+  "career_certification_commitments": []
+}

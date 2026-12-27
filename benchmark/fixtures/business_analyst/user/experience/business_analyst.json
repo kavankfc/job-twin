@@ -1,0 +1,69 @@
+{
+  "schema_version": "8.0",
+  "title": "Business Analyst",
+  "organization": "Cedar Peak Retail",
+  "location": "Remote",
+  "dates": "January 2019 – December 2023",
+  "technologies": [
+    "SQL",
+    "Microsoft Excel",
+    "Power BI"
+  ],
+  "scale": [
+    "8 store and operations managers",
+    "18 UAT participants"
+  ],
+  "highlights": [
+    {
+      "situation": "Store teams had inconsistent replenishment steps and recurring order exceptions.",
+      "action": {
+        "methodologies": [
+          "stakeholder workshops",
+          "requirements elicitation",
+          "process mapping"
+        ],
+        "technical_tools": [
+          "Microsoft Excel"
+        ],
+        "description": "Interviewed store managers, mapped current and future workflows, and documented requirements and acceptance criteria for replenishment changes."
+      },
+      "outcomes": [
+        "Reduced order exceptions by 26%."
+      ]
+    },
+    {
+      "situation": "Operations managers needed timely sales and inventory performance reporting.",
+      "action": {
+        "methodologies": [
+          "data reconciliation",
+          "KPI reporting"
+        ],
+        "technical_tools": [
+          "SQL",
+          "Microsoft Excel",
+          "Power BI"
+        ],
+        "description": "Reconciled sales and inventory data and built Power BI dashboards for store and operations leaders."
+      },
+      "outcomes": [
+        "Reduced weekly report preparation from 12 hours to 3 hours."
+      ]
+    },
+    {
+      "situation": "A point-of-sale and inventory system update required business validation before rollout.",
+      "action": {
+        "methodologies": [
+          "acceptance criteria",
+          "user acceptance testing"
+        ],
+        "technical_tools": [
+          "Microsoft Excel"
+        ],
+        "description": "Coordinated user acceptance testing with business users and tracked issues against documented acceptance criteria."
+      },
+      "outcomes": [
+        "Completed 42 test scenarios with 18 business users before rollout."
+      ]
+    }
+  ]
+}

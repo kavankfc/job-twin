@@ -1,0 +1,18 @@
+{
+  "schema_version": "8.0",
+  "memory_format": "split_user_memory",
+  "schema": "../../skills/user-json-memory/user.schema.json",
+  "files": {
+    "profile": "profile.json",
+    "skills": "skills.json",
+    "resume_preferences": "resume_preferences.json",
+    "experience": [
+      "experience/business_analyst.json",
+      "experience/sales_representative.json",
+      "experience/waiter.json"
+    ],
+    "projects": "projects.json",
+    "education": "education.json",
+    "certifications": "certifications.json"
+  }
+}

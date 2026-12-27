@@ -1,0 +1,30 @@
+{
+  "schema_version": "8.0",
+  "title": "Waiter",
+  "organization": "The Lantern Bistro",
+  "location": "Remote",
+  "dates": "May 2014 – May 2016",
+  "technologies": [
+    "Point-of-sale system"
+  ],
+  "scale": [
+    "Restaurant dining room"
+  ],
+  "highlights": [
+    {
+      "situation": "Guests needed attentive table service during busy restaurant shifts.",
+      "action": {
+        "methodologies": [
+          "guest service"
+        ],
+        "technical_tools": [
+          "Point-of-sale system"
+        ],
+        "description": "Took orders, coordinated with kitchen staff, and processed payments."
+      },
+      "outcomes": [
+        "Handled daily service duties as part of the front-of-house team."
+      ]
+    }
+  ]
+}

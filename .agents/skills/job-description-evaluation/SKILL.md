@@ -1,24 +1,35 @@
 ---
 name: job-description-evaluation
-description: Evaluate a normalized job description and write employer-side role_expectations.json. Route raw postings through parent-led intake; candidate fit belongs to candidate-evidence-retrieval.
+description: Evaluate a job description during intake, normalize raw postings, create employer-side role_expectations.json, and produce an evidence-based fit assessment without drafting application artifacts.
 ---
 
 # Job Description Evaluation
 
 ## Trigger
 
-Use for employer-side JD analysis. For raw postings or candidate-fit requests, route the dependent work to the parent and evidence librarian under `shared-rules.md`.
+Use for new job/JD intake, JD normalization, employer-side role analysis, or a fit assessment.
 
 ## Required workflow
 
-1. Read repository-root `shared-rules.md`.
-2. Require a normalized job folder containing `jd.md`. If the input is still raw, return it to the parent for intake rather than creating folders or methodology notes here. Preserve normalized JD text and existing artifacts.
-3. Write `role_expectations.json` with posting metadata, company/industry context, role purpose, duties, requirements, assets/provisos, seniority signals, inferred day-to-day expectations, success measures, and concise JD-only keywords. Mark inference explicitly.
-   - Use exact or near-exact JD wording for high-signal role capabilities, tools, methods, domain expertise, and success signals. Keep generic responsibility phrases in duties or notes, not the keyword list.
-4. Keep employer facts separate from candidate evidence. Do not read candidate memory, classify candidate matches, score fit, or give positioning/gap advice; the librarian owns those decisions.
+1. From the repository root, read `instruction.md` before processing the JD.
+2. Check `data/raw/*.md`. Normalize every new raw Markdown posting first, following `instruction.md`:
+   - infer company and role;
+   - create `data/YYYYMM/company_role_title/` using lowercase snake case;
+   - preserve the posting as `jd.md`;
+   - create or update that folder's `methodology_summary.md`.
+3. If a normalized folder already exists, use its `jd.md` and preserve existing artifacts.
+4. Keep `role_expectations.json` employer-side. Record source and posting metadata (company, industry, role, level, department, location, work arrangement, employment type, salary, close date), role purpose, duties, requirements, assets/provisos, seniority signals, inferred day-to-day expectations, and success measures. Mark inference explicitly. Select concise, exact or near-exact JD keywords for role identity, capabilities, methods, tools, domain expertise, and success signals. Put generic wording in duties or notes.
+5. If comparing against the candidate, read `skills/user-json-memory/SKILL.md` before reading `data/user/`. Cite source files and distinguish evidence from inference.
+6. Produce a separate fit assessment based mainly on requirements. Classify each material requirement or keyword as `supported`, `adjacent`, or `gap` (use `unsupported` when a term has no candidate evidence). Explain the evidence or missing evidence and any score.
 
-## Output
+## Outputs
 
-`data/YYYYMM/company_role_title/role_expectations.json`
+- `data/YYYYMM/company_role_title/role_expectations.json`
+- `data/YYYYMM/company_role_title/fit_assessment.md` (or the existing job-folder fit-assessment convention)
+- `data/YYYYMM/company_role_title/methodology_summary.md` for job-specific intake notes
 
-Return this path to the librarian through the parent. Do not draft application artifacts or write the fit assessment or methodology notes.
+Maintain a hard boundary: employer facts and marked inferences belong in `role_expectations.json`; candidate facts, classifications, and fit reasoning belong in the fit assessment. Do not put candidate evidence, fit scores, application strategy, or gap advice in `role_expectations.json`.
+
+## Non-goals
+
+Do not draft or revise a resume/CV, cover letter, or other candidate artifact. The existing `skills/resume-writer/SKILL.md` and `skills/cover-letter-writer/SKILL.md` own all drafting rules.

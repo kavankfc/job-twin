@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "purpose": "Synthetic benchmark display preferences",
+  "section_order": [
+    "professional_profile",
+    "skills",
+    "employment_history",
+    "education_certifications"
+  ],
+  "skills_display": {},
+  "writing_style": [
+    "Plain verbs",
+    "Preserve supported metrics",
+    "Clearly state ownership"
+  ]
+}

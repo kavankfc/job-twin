@@ -77,7 +77,7 @@ When the letter targets an organization rather than one role:
 ## Drafting Rules
 
 - Under 410 words. Short paragraphs, plain verbs.
-- Handle gaps honestly and without apology: name obvious ramp-up areas briefly and state how they'd be approached; mention a gap only when it will be obvious to the reader.
+- Ground past work and proposed contributions in supported capabilities. Avoid implying unsupported tool or domain experience, including in the closing. Address obvious gaps briefly with a realistic ramp-up approach.
 - Metrics only when supported; facts must match the resume exactly, and unsupported keywords must not be claimed.
 - Salary stays out unless the user asks; then use neutral wording ("the posted range aligns with my market research; I am comfortable discussing compensation within it").
 - Don't copy internet cover-letter examples.
